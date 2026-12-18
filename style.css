@@ -74,3 +74,4 @@ body {
 .assignments a:hover {
   background: #f1f1f1;
 }
+.assignment-card{display:flex;flex-direction:column;gap:6px;align-items:stretch;text-align:center}.assignments .report-link{font-size:14px;padding:9px 12px; background:#fff;color:#102f92}.assignments{margin-top:10vh;gap:16px}
